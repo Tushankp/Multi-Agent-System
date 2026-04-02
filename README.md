@@ -1,4 +1,4 @@
-Multi-Agent GenAI System with RAG
+#Multi-Agent GenAI System with RAG
 
 A Multi-Agent LLM-based system designed for intelligent task orchestration and high-accuracy information retrieval. This project leverages Retrieval-Augmented Generation (RAG) with hybrid search (FAISS + BM25) and specialized agents for modular and scalable problem-solving.
 
